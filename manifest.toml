@@ -5,7 +5,7 @@ name = "IT Tools"
 description.en = "Collection of handy online tools for developers"
 description.fr = "Collection d'outils pratiques en ligne pour les développeurs"
 
-version = "2026.11.22~ynh1"
+version = "2026.11.29~ynh1"
 
 maintainers = ["oleole39"]
 
@@ -47,8 +47,8 @@ ram.runtime = "20M"
 
         [resources.sources.main]
         # This is not used as we are using git clone. It's only here for autoupdate.
-        url = "https://github.com/sharevb/it-tools/archive/ea75c38a0966c96d9ec53a34102032cf6d3c8e0e.tar.gz"
-        sha256 = "ffd015efb4f642bcb0d6e9b8b04a7e171ecb2f1ea9c6ddf9825d8da470ed674b"
+        url = "https://github.com/sharevb/it-tools/archive/4e3b86ba39dc086ceb95c8a8738eef60575598a1.tar.gz"
+        sha256 = "1a33671f2e6a555d4dc70eaa7fb0fcb9c6768a931d3a672f22d2c0311de5189d"
         prefetch = false
         autoupdate.strategy = "latest_github_commit"
         
