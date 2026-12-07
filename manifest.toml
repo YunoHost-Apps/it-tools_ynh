@@ -53,8 +53,8 @@ ram.runtime = "20M"
         autoupdate.strategy = "latest_github_commit"
         
         [resources.sources.ynh_build]
-        url = "https://github.com/YunoHost-Apps/it-tools_ynh/releases/download/v2026.11.29-4e3b86ba/it-tools_v2026.11.29-4e3b86ba_ynh.zip"
-        sha256 = "e87762b3c1aa138fef2808e18b4bd342963404e1f337ca3a6377e8b1721d9487"
+        url = "https://github.com/YunoHost-Apps/it-tools_ynh/releases/download/v2026.12.05-0876ebba/it-tools_v2026.12.05-0876ebba_ynh.zip"
+        sha256 = "7f67b58a80f10d1d7eb075809a0ad0119ed7e04824dd0c441a15bd87a42a8ea3"
         format = "zip"
         extract = true
         in_subdir = true
