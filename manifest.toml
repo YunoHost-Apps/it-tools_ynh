@@ -5,7 +5,7 @@ name = "IT Tools"
 description.en = "Collection of handy online tools for developers"
 description.fr = "Collection d'outils pratiques en ligne pour les développeurs"
 
-version = "2026.12.05~ynh1"
+version = "2026.12.12~ynh1"
 
 maintainers = ["oleole39"]
 
@@ -47,14 +47,14 @@ ram.runtime = "20M"
 
         [resources.sources.main]
         # This is not used as we are using git clone. It's only here for autoupdate.
-        url = "https://github.com/sharevb/it-tools/archive/0876ebba7410d2ffc258962816e63cb281e8c266.tar.gz"
-        sha256 = "0f45636bea81fbc63340b58901fbffde07f6097075af0a41c7d361d99d42c682"
+        url = "https://github.com/sharevb/it-tools/archive/31c1be116eec9a6dccc0a119b6744e40c1addfbf.tar.gz"
+        sha256 = "96674c3722848dc4d70176ef9111ea67ddbeee26ab94fd87d47f0090154c19f4"
         prefetch = false
         autoupdate.strategy = "latest_github_commit"
         
         [resources.sources.ynh_build]
-        url = "https://github.com/YunoHost-Apps/it-tools_ynh/releases/download/v2026.12.05-0876ebba/it-tools_v2026.12.05-0876ebba_ynh.zip"
-        sha256 = "7f67b58a80f10d1d7eb075809a0ad0119ed7e04824dd0c441a15bd87a42a8ea3"
+        url = "https://github.com/YunoHost-Apps/it-tools_ynh/releases/download/v2026.12.12-31c1be11/it-tools_v2026.12.12-31c1be11_ynh.zip"
+        sha256 = "c8432a06f5882f461ed6becafed05d958f61ebaf1c581475ba5b0072b24a9d3e"
         format = "zip"
         extract = true
         in_subdir = true
