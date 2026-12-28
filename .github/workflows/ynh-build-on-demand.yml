@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Build release
         id: build_release
@@ -35,7 +35,7 @@ jobs:
 
       - name: Prepare draft release
         id: draft_release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           files: ${{ steps.build_release.outputs.YNH_RELEASE_FILE }}
@@ -62,7 +62,7 @@ jobs:
           }' manifest.toml
 
       - name: Commit changes to manifest.toml
-        uses: EndBug/add-and-commit@v9
+        uses: EndBug/add-and-commit@v10
         with:
           default_author: github_actions
           message: 'Upgrade release in manifest'
